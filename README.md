@@ -1,16 +1,13 @@
-## Hi there 👋
+### iOS jailbreak developer & security researcher
 
-<!--
-**TheRealClarity/TheRealClarity** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Projects
 
-Here are some ideas to get you started:
+- **[ClearSword](https://github.com/TheRealClarity/ClearSword)**
+- **[Momentarius](https://github.com/staturnzz/momentarius)**
+- **[Turdus Merula](https://sep.lol/)**
+- **[wtfis](https://github.com/TheRealClarity/wtfis)**
+- **[Trigon-Legacy](https://github.com/TheRealClarity/Trigon-Legacy)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+[Blog](https://therealclarity.github.io/blog/) · [X](https://x.com/imnotclarity)
